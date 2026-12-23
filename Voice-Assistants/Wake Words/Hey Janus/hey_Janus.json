@@ -1,8 +1,8 @@
 {
   "type": "micro",
   "wake_word": "Hey Janus",
-  "author": "Ben",
-  "website": "https://github.com/kahrendt/microWakeWord",
+  "author": "Chronos47",
+  "website": "https://www.greennexus.net",
   "model": "hey_Janus.tflite",
   "trained_languages": [
     "en"
